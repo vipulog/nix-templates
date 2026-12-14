@@ -1,7 +1,7 @@
-{self, ...}: {
+{
   flake.templates = {
     simple = {
-      path = "${self}/templates/simple";
+      path = ./simple;
 
       description = ''
         A minimal flake-parts based Nix template, pre-configured with direnv,
